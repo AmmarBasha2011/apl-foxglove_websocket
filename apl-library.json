@@ -1,0 +1,20 @@
+{
+  "name": "foxglove_websocket",
+  "package": "foxglove-websocket",
+  "version": "1.0.0",
+  "title": "مكتبة foxglove_websocket للغة APL",
+  "description": "مكتبة foxglove_websocket للغة APL. كلمات عربية للغة APL تلف حزمة foxglove_websocket.",
+  "entry": "foxglove_websocket_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "foxglove-websocket"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "foxglove_websocket"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-foxglove_websocket"
+}
